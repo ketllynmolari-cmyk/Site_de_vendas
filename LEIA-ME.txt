@@ -1,0 +1,29 @@
+PROJETO: CASA AURA — LOJA VIRTUAL DE DECORAÇÃO
+
+ARQUIVOS
+- index.html: estrutura e conteúdo do site.
+- style.css: cores, fontes, layout e responsividade.
+
+COMO ABRIR
+1. Extraia os arquivos do ZIP.
+2. Mantenha index.html e style.css na mesma pasta.
+3. Abra index.html no navegador.
+
+COMO PUBLICAR NO GITHUB PAGES
+1. Crie um repositório no GitHub.
+2. Envie index.html e style.css para a raiz do repositório.
+3. Acesse Settings > Pages.
+4. Em Build and deployment, escolha Deploy from a branch.
+5. Selecione a branch main e a pasta /(root), depois salve.
+
+PERSONALIZAÇÃO ANTES DA ENTREGA
+- Troque [Nome dos integrantes] no rodapé pelos nomes do grupo.
+- Substitua o telefone demonstrativo por um contato real ou remova-o.
+- Atualize o e-mail e o Instagram se necessário.
+- As fotos são carregadas de URLs externas do Unsplash; é necessária conexão com a internet.
+- Os preços e produtos são exemplos fictícios para fins escolares.
+
+DESAFIO IA
+A IA foi utilizada como apoio para sugerir o nome Casa Aura, o slogan
+"Seu lar, do seu jeito", descrições dos seis produtos, textos institucionais
+e uma direção visual minimalista com tons naturais.
